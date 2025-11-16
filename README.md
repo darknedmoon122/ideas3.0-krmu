@@ -1,1 +1,0 @@
-# ideas3.0-krmu
